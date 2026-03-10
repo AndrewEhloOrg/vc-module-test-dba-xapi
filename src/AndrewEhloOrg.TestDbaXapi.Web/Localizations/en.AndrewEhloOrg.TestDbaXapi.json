@@ -1,0 +1,24 @@
+{
+  "TestDbaXapi": {
+    "blades": {
+      "hello-world": {
+        "title": "Hello world blade"
+      }
+    }
+  },
+  "permissions": {
+    "test-dba-xapi:access": "Open TestDbaXapi menu",
+    "test-dba-xapi:create": "Create TestDbaXapi related data",
+    "test-dba-xapi:read": "View TestDbaXapi related data",
+    "test-dba-xapi:update": "Update TestDbaXapi related data",
+    "test-dba-xapi:delete": "Delete TestDbaXapi related data"
+  },
+  "settings": {
+    "TestDbaXapi": {
+      "Enabled": {
+        "title": "TestDbaXapi Enabled",
+        "description": "TestDbaXapi Enabled setting"
+      }
+    }
+  }
+}
